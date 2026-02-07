@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+      * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    background-image: url(file:///Users/subhosutradhar/Downloads/20260123_130620.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+header{
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    background-color: rgb(1, 101, 184);
+}
+
+h1{
+    display: flex;
+    margin-left: 20px;
+    color: white;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+}
+
+.my_description{
+    width: 100%;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    margin-top: 100px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.my_description h2{
+    color: rgb(0, 7, 12);
+    margin-bottom: 10px;
+}
+
+.my_description p{
+    color: #333;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+.myphotos{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    justify-content: center;
+     background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+     width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.myphotos h2{
+    color: rgb(255, 255, 255);
+    margin-bottom: 10px;
+}
+
+.myphotos img{
+    width: 150px;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: transform 0.3s ease;
+    overflow: hidden;
+}
+
+.myphotos img:hover{
+    transform: scale(1.05);
+    overflow: hidden;
+}
+
+.my_projects{
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+     width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+.my_projects h2{
+    color: rgb(7, 150, 233);
+    margin-bottom: 10px;
+}
+
+.progress {
+    --size: 140px;
+    --fill: #0a84ff;
+    --track: #e6e6e6;
+    --thickness: 14px;
+    --bg: white;
+
+    width: var(--size);
+    height: var(--size);
+    border-radius: 50%;
+    background: conic-gradient(
+        var(--fill) calc(var(--value) * 1%),
+        var(--track) 0 );
+    display: grid;
+    place-items: center;
+    position: relative;
+    background-color: #f7f7f7;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+
+}
+
+
+
+      .progress::before {
+        content: "";
+        position: absolute;
+        inset: var(--thickness);
+        background: var(--bg);
+        border-radius: 50%;
+      }
+
+      .progress__label {
+        position: relative;
+        font-size: 2.2rem;
+        font-weight: 600;
+        letter-spacing: 0.5px;
+      }
+
+      .progress__label span {
+        font-size: 0.9rem;
+        opacity: 0.7;
+      }
+
+      .progress-wrap {
+        display: grid;
+        gap: 10px;
+        justify-items: center;
+        margin-left: 100px;
+      }
+
+      .progress-grid {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: nowrap;
+        justify-content: space-between;
+        align-items: center;
+        align-content: center;
+        gap: 28px;
+        width: min(900px, 100%);
+        margin-left: 50px;
+      }
+
+      .skill-name {
+        font-size: 0.95rem;
+        letter-spacing: 0.5px;
+        margin-top: 6px;
+        font-weight: 600;
+        color: aliceblue;
+      }
+
+      .progress__label{
+        text-align: center;
+        line-height: 1.1;
+      }
+
+      .skill-html {
+    --fill: #e44d26;
+}
+.skill-html .skill-name {
+    color: #e44d26;
+}
+
+.skill-css {
+    --fill: #2965f1;
+}
+.skill-css .skill-name {
+    color: #2965f1;
+}
+
+.skill-js {
+    --fill: #f7df1e;
+}
+.skill-js .skill-name {
+    color: #c9b400;
+}
+
+.skill-c {
+    --fill: #00599c;
+}
+.skill-c .skill-name {
+    color: #00599c;
+}
+
+.skill{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #fffdfd;
+}
+
+
+.contact_me{
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+     width: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.contact_me h2{
+    color: rgb(1, 101, 184);
+    margin-bottom: 10px;
+}
+
+.contact_me p{
+    color: #333;
+    font-size: 1.2rem;
+    line-height: 1.5;
+}
+
+
+
+footer{
+    background-color: rgb(1, 101, 184);
+    width: 100%;
+    color: white;
+    padding: 15px 30px;
+    font-size: 1.5rem;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.back{  
+    display: block;
+    width: 100%;
+background-color: rgba(50, 1, 164, 0.6);
+margin-top: 20px;
+}
+
+.navbar{
+    display: grid;
+    justify-content: end;
+    align-items: right;
+    padding-right: 20px;
+    background-color: transparent;
+    padding-top: 20px;
+    padding-left: 20px;
+}
+
+h1{
+    display: grid;
+    margin-left: 20px;
+    margin-top: -30px;
+    color: white;
+    font-size: 2rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+    justify-content: start;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}   
+
+.nav-links li {
+    margin-left: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #dd5110;
+}
+
+
+    </style>
+</head>
+<body>
+<div class="back">
+    <header>
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#about"><h3>About Me</h3></a></li>
+                <li><a href="#photos"><h3>Photos</h3></a></li>
+                <li><a href="#projects"><h3>Projects</h3></a></li>
+                <li><a href="#contact"><h3>Contact</h3></a></li>
+            </ul>
+        </nav>
+        <h1>My Portfolio</h1>
+    </header>
+    <section class="my_description" id="about">
+        <h2>About Me</h2>
+        <p>Hello! I'm Subho Sutradhar, a passionate web developer with experience in creating dynamic and responsive websites. I love coding and designing user-friendly interfaces. Currently studying Engineering in Dr. B.C. Roy Engineering College.</p>
+    </section>
+<br><br>
+    <section class="myphotos" id="photos">
+        <h2>ME:</h2>
+        <br>
+        <img src="file:///Users/subhosutradhar/Downloads/IMG_20251102_210323_384.webp" alt="Photo 1" width="200" height="150">
+        <img src="file:///Users/subhosutradhar/Downloads/IMG_20251225_170455000_HDR.jpg" alt="Photo 2" width="200" height="150">
+        <img src="file:///Users/subhosutradhar/Downloads/IMG-20251114-WA0187.jpg" alt="Photo 3" width="200" height="150">
+    </section>
+    <section class="my_projects" id="projects">
+        <h2>My Projects</h2>
+        <ul>
+            <li><a href="project1.html">Project 1</a></li>
+            <li><a href="project2.html">Project 2</a></li>
+            <li><a href="project3.html">Project 3</a></li>
+            <li><a href="project4.html">Project 4</a></li>
+        </ul>
+    </section>
+    <br><br>
+    <h2 class="skill">My Skills:</h2>
+    <br>
+<div class="progress-grid">
+      <div class="progress-wrap">
+        <div class="progress skill-html" style="--value: 90;">
+          <div class="progress__label">90<span>%</span></div>
+        </div>
+        <div class="skill-name">HTML</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress skill-css" style="--value: 90;">
+          <div class="progress__label">90<span>%</span></div>
+        </div>
+        <div class="skill-name">CSS</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress skill-js" style="--value: 20;">
+          <div class="progress__label">20<span>%</span></div>
+        </div>
+        <div class="skill-name">JAVASCRIPT</div>
+      </div>
+
+      <div class="progress-wrap">
+        <div class="progress skill-c" style="--value: 75;">
+          <div class="progress__label">75<span>%</span></div>
+        </div>
+        <div class="skill-name">C</div>
+      </div>
+    </div>
+    <section class="contact_me" id="contact">
+        <h2>Contact Me</h2>
+        <p>Email: subhosutradhar2007@gmail.com</p>
+        <p>Phone: +91 9907885970</p>
+    </section>
+<br><br>
+    <footer>
+        <p>&copy; 2024 Subho Sutradhar. All rights reserved.</p>
+    </footer>
+    </div>
+
+    <script>
+        // JavaScript to handle the progress bars
+        document.querySelectorAll('.progress').forEach(progress => {
+            const value = progress.style.getPropertyValue('--value');
+            progress.style.setProperty('--value', value);
+        });
+
+        // JavaScript to handle the navigation links (optional)
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', (e) => {
+                e.preventDefault();
+
+                const targetId = link.getAttribute('href');
+                const targetSection = document.querySelector(targetId);
+                if (targetSection) {
+                    targetSection.scrollIntoView({ behavior: 'smooth' });
+                }
+            });
+        });
+
+        // JavaScript to handle the image hover effect (optional)
+        document.querySelectorAll('.myphotos img').forEach(img => {     
+            img.addEventListener('mouseover', () => {
+                img.style.transform = 'scale(2.05)';
+            });
+            img.addEventListener('mouseout', () => {
+                img.style.transform = 'scale(1)';
+            });
+        });
+
+        // JavaScript to handle the contact section (optional)
+         document.querySelector('.contact_me').addEventListener('click', () => {
+            alert('Feel free to reach out to me via email or phone!');
+        }); 
+
+        // JavaScript to handle the footer (optional)
+        document.querySelector('footer').addEventListener('click', () => {
+            alert('Thank you for visiting my portfolio!');
+        });
+
+        // JavaScript to handle the header (optional)
+    
+        // JavaScript to handle the about section (optional)
+        document.querySelector('.my_description').addEventListener('click', () => {
+            alert('This is a brief description about me.');
+        });
+
+        // JavaScript to handle the projects section (optional)
+        document.querySelector('.my_projects').addEventListener('click', () => {
+            alert('Here are some of my projects. Click on them to learn more!');
+        });
+
+        // JavaScript to handle the skills section (optional)
+        document.querySelector('.progress.skill-html').addEventListener('click', () => {
+            alert('HTML: 90% proficiency');
+        });
+        document.querySelector('.progress.skill-css').addEventListener('click', () => {
+            alert('CSS: 90% proficiency');
+        });
+        document.querySelector('.progress.skill-js').addEventListener('click', () => {
+            alert('JavaScript: 20% proficiency');
+        });
+        document.querySelector('.progress.skill-c').addEventListener('click', () => {
+            alert('C: 75% proficiency');
+        });
+
+
+       
+    </script>
+</body>
+</html>
